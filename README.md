@@ -7,7 +7,7 @@
 ## Objectives
 
 - Explore the use of Artificial Intelligence in music recommendation.
-  <img width="1000" height="auto" alt="image" src="https://github.com/user-attachments/assets/3700f10b-974b-407c-a207-181992852f90" />
+ <img width="1000" height="auto" alt="image" src="https://github.com/user-attachments/assets/f1a4df93-ae71-42df-9ccf-c7667a3ef19f" />
 
 - Connect different moods with suitable music.
   <img width="1000" height="auto" alt="image" src="https://github.com/user-attachments/assets/ae8d6cee-742c-44dd-b5c1-ac73736fbcee" />
